@@ -1,0 +1,483 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angora | Creative Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="theme-switcher">
+        <button class="theme-toggle" type="button" aria-label="Toggle theme colors">
+            <i class="fas fa-cog"></i>
+        </button>
+        <div class="theme-panel">
+            <p class="mb-2 text-uppercase small fw-semibold text-muted">Theme</p>
+            <div class="d-flex flex-wrap gap-2">
+                <button class="color-dot" data-color="#e43a47" aria-label="Red"></button>
+                <button class="color-dot" data-color="#0d6efd" aria-label="Blue"></button>
+                <button class="color-dot" data-color="#28a745" aria-label="Green"></button>
+                <button class="color-dot" data-color="#ff9f1c" aria-label="Orange"></button>
+                <button class="color-dot" data-color="#7c3aed" aria-label="Purple"></button>
+            </div>
+        </div>
+    </div>
+
+    <header id="home" class="hero position-relative">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-uppercase d-flex align-items-center gap-2" href="#home">
+                    <img src="https://omokhtar407.github.io/Angora/img/logo-white.png" alt="Angora logo" height="26">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                    <div class="d-none d-lg-flex ms-4 social-nav">
+                        <a class="text-decoration-none me-3" href="#"><i class="fab fa-twitter"></i></a>
+                        <a class="text-decoration-none me-3" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a class="text-decoration-none" href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div id="heroCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="https://omokhtar407.github.io/Angora/img/slideshow-1.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Slide 1">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-text text-center text-white">
+                        <h1 class="fw-bold display-5">We Build <br> Great Brands.</h1>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="https://omokhtar407.github.io/Angora/img/slideshow-2.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Slide 2">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-text text-center text-white">
+                        <h1 class="fw-bold display-5">Focused <br> on Strategy.</h1>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="https://omokhtar407.github.io/Angora/img/slideshow-3.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Slide 3">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-text text-center text-white">
+                        <h1 class="fw-bold display-5">Advanced in <br> digital works.</h1>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <a href="#about" class="scroll-down d-none d-sm-flex text-decoration-none">
+            <span></span>
+        </a>
+    </header>
+
+    <main>
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2 class="fw-bold">About Us</h2>
+                    <div class="section-line mx-auto"></div>
+                    <p class="text-muted mt-3">Pellentesque elementum libero enim, eget gravida nunc laoreet et. Nullam ac enim auctor, fringilla risus at, imperdiet turpis.</p>
+                </div>
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <p class="mb-3">Pellentesque vel elit egestas, pretium est ac, convallis orci. Vivamus sem nisl, tristique vel fringilla vitae, efficitur at eros.</p>
+                        <p class="mb-3">Nunc placerat iaculis pulvinar. Mauris ut dui sit amet elit fermentum fermentum. Fusce tincidunt diam at bibendum porta.</p>
+                        <p class="mb-0">Aliquam nunc felis, sagittis eu purus non, interdum vehicula urna. Vivamus congue diam sapien, eu pellentesque ipsum ultricies quis.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="progress-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span>Branding</span><span>80%</span></div>
+                            <div class="progress">
+                                <div class="progress-bar bg-danger" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span>Web Design</span><span>95%</span></div>
+                            <div class="progress">
+                                <div class="progress-bar bg-danger" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span>Graphic Design</span><span>85%</span></div>
+                            <div class="progress">
+                                <div class="progress-bar bg-danger" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="d-flex justify-content-between mb-1"><span>Development</span><span>70%</span></div>
+                            <div class="progress">
+                                <div class="progress-bar bg-danger" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2 class="fw-bold">Services</h2>
+                    <div class="section-line mx-auto"></div>
+                    <p class="text-muted mt-3">Nullam ac enim auctor, fringilla risus at, imperdiet turpis. Pellentesque elementum libero enim, eget gravida nunc laoreet et.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card h-100 p-4 bg-white shadow-sm">
+                            <div class="icon-box mb-3"><i class="fas fa-laptop"></i></div>
+                            <h5 class="fw-semibold">Responsive Layout</h5>
+                            <p class="text-muted mb-0">Ferri reque integre mea ut, eu eos vide errem noluise se. Putent laoreet et ius.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card h-100 p-4 bg-white shadow-sm">
+                            <div class="icon-box mb-3"><i class="fas fa-pencil-ruler"></i></div>
+                            <h5 class="fw-semibold">Modern Design</h5>
+                            <p class="text-muted mb-0">Ferri reque integre mea ut, eu eos vide errem noluise se. Putent laoreet et ius.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card h-100 p-4 bg-white shadow-sm">
+                            <div class="icon-box mb-3"><i class="fas fa-flag"></i></div>
+                            <h5 class="fw-semibold">Brand Identity</h5>
+                            <p class="text-muted mb-0">Ferri reque integre mea ut, eu eos vide errem noluise se. Putent laoreet et ius.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card h-100 p-4 bg-white shadow-sm">
+                            <div class="icon-box mb-3"><i class="fas fa-video"></i></div>
+                            <h5 class="fw-semibold">Motion & Video</h5>
+                            <p class="text-muted mb-0">Ferri reque integre mea ut, eu eos vide errem noluise se. Putent laoreet et ius.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card h-100 p-4 bg-white shadow-sm">
+                            <div class="icon-box mb-3"><i class="fas fa-headphones"></i></div>
+                            <h5 class="fw-semibold">Audio Support</h5>
+                            <p class="text-muted mb-0">Ferri reque integre mea ut, eu eos vide errem noluise se. Putent laoreet et ius.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card h-100 p-4 bg-white shadow-sm">
+                            <div class="icon-box mb-3"><i class="fas fa-sliders-h"></i></div>
+                            <h5 class="fw-semibold">Customizable</h5>
+                            <p class="text-muted mb-0">Ferri reque integre mea ut, eu eos vide errem noluise se. Putent laoreet et ius.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta section-padding text-white text-center">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h3 class="fw-bold mb-2">Do you have any ideas?</h3>
+                        <p class="mb-0 text-white-75">Let's collaborate on your next brand, website, or campaign.</p>
+                    </div>
+                    <div class="col-md-4 mt-3 mt-md-0">
+                        <a class="btn btn-light px-4" href="#contact">Contact us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2 class="fw-bold">Projects</h2>
+                    <div class="section-line mx-auto"></div>
+                    <p class="text-muted mt-3">Recent shots from our portfolio. Swap images/text for real work later.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="portfolio-card position-relative overflow-hidden rounded shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" class="w-100 h-100 object-fit-cover" alt="Project 1">
+                            <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                                <h5 class="fw-semibold mb-1">Brand Refresh</h5>
+                                <span class="small">Identity</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="portfolio-card position-relative overflow-hidden rounded shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" class="w-100 h-100 object-fit-cover" alt="Project 2">
+                            <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                                <h5 class="fw-semibold mb-1">Landing Page</h5>
+                                <span class="small">Web Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="portfolio-card position-relative overflow-hidden rounded shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=800&q=80" class="w-100 h-100 object-fit-cover" alt="Project 3">
+                            <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                                <h5 class="fw-semibold mb-1">Mobile App</h5>
+                                <span class="small">Product</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="portfolio-card position-relative overflow-hidden rounded shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1474631245212-32dc3c8310c6?auto=format&fit=crop&w=800&q=80" class="w-100 h-100 object-fit-cover" alt="Project 4">
+                            <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                                <h5 class="fw-semibold mb-1">Campaign Visuals</h5>
+                                <span class="small">Marketing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="portfolio-card position-relative overflow-hidden rounded shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&fit=crop&w=800&q=80" class="w-100 h-100 object-fit-cover" alt="Project 5">
+                            <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                                <h5 class="fw-semibold mb-1">Print Collateral</h5>
+                                <span class="small">Branding</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="portfolio-card position-relative overflow-hidden rounded shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=800&q=80" class="w-100 h-100 object-fit-cover" alt="Project 6">
+                            <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                                <h5 class="fw-semibold mb-1">Product Shots</h5>
+                                <span class="small">Photography</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2 class="fw-bold">Our Team</h2>
+                    <div class="section-line mx-auto"></div>
+                    <p class="text-muted mt-3">Vestibulum ante ipsum primis in faucibus orci. Morbi tincidunt urna imperdiet tincidunt rhoncus.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-3 col-6">
+                        <div class="team-card text-center h-100">
+                            <div class="team-photo mb-3">
+                                <img src="https://omokhtar407.github.io/Angora/img/member-1.jpg" alt="Michael Broad">
+                                <div class="team-social d-flex justify-content-center align-items-center">
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                                </div>
+                            </div>
+                            <h6 class="fw-semibold mb-0">Michael Broad</h6>
+                            <small class="text-muted">Web Designer</small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="team-card text-center h-100">
+                            <div class="team-photo mb-3">
+                                <img src="https://omokhtar407.github.io/Angora/img/member-2.jpg" alt="Jeannette Crow">
+                                <div class="team-social d-flex justify-content-center align-items-center">
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                                </div>
+                            </div>
+                            <h6 class="fw-semibold mb-0">Jeannette Crow</h6>
+                            <small class="text-muted">CEO Founder</small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="team-card text-center h-100">
+                            <div class="team-photo mb-3">
+                                <img src="https://omokhtar407.github.io/Angora/img/member-3.jpg" alt="Martin Lawrence">
+                                <div class="team-social d-flex justify-content-center align-items-center">
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                                </div>
+                            </div>
+                            <h6 class="fw-semibold mb-0">Martin Lawrence</h6>
+                            <small class="text-muted">App Developer</small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="team-card text-center h-100">
+                            <div class="team-photo mb-3">
+                                <img src="https://omokhtar407.github.io/Angora/img/member-4.jpg" alt="Isabella Dowson">
+                                <div class="team-social d-flex justify-content-center align-items-center">
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                                </div>
+                            </div>
+                            <h6 class="fw-semibold mb-0">Isabella Dowson</h6>
+                            <small class="text-muted">Creative Director</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="section-padding">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2 class="fw-bold">Latest Posts</h2>
+                    <div class="section-line mx-auto"></div>
+                    <p class="text-muted mt-3">Quick dummy posts to mirror the Angora blog block.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Post 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Sunset in Venice</h5>
+                                <p class="card-text text-muted">Ferri reque integre mea ut, eos vide errem noluise se. Putent laoreet et ius.</p>
+                                <a href="#" class="text-danger fw-semibold text-decoration-none">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Post 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Lighted Concrete City</h5>
+                                <p class="card-text text-muted">Ferri reque integre mea ut, eos vide errem noluise se. Putent laoreet et ius.</p>
+                                <a href="#" class="text-danger fw-semibold text-decoration-none">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Post 3">
+                            <div class="card-body">
+                                <h5 class="card-title">Aerial View of Village</h5>
+                                <p class="card-text text-muted">Ferri reque integre mea ut, eos vide errem noluise se. Putent laoreet et ius.</p>
+                                <a href="#" class="text-danger fw-semibold text-decoration-none">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2 class="fw-bold">Get In Touch</h2>
+                    <div class="section-line mx-auto"></div>
+                    <p class="text-muted mt-3">Mauris at tempus mi, ut iaculis dui. Integer laoreet mattis justo nec pretium.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <div class="contact-info p-4 bg-white h-100 shadow-sm">
+                            <div class="d-flex align-items-start mb-4">
+                                <i class="fas fa-map-marker-alt fa-lg text-danger me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Address</h6>
+                                    <p class="mb-0 text-muted">1650 Lombard Street, San Francisco, CA 94123</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start mb-4">
+                                <i class="fas fa-phone fa-lg text-danger me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Phone</h6>
+                                    <p class="mb-0 text-muted">+1 (415) 876-3250 / +1 (415) 876-3251</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-envelope fa-lg text-danger me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Email</h6>
+                                    <p class="mb-0 text-muted">hello@angora.studio</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="p-4 bg-white shadow-sm h-100">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" placeholder="Name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <input type="email" class="form-control" placeholder="Email" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <input type="text" class="form-control" placeholder="Subject" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <textarea class="form-control" rows="4" placeholder="Message" required></textarea>
+                                    </div>
+                                    <div class="col-12 d-flex justify-content-end">
+                                        <button type="submit" class="btn btn-danger px-4">Send Message</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center text-white">
+        <div class="container">
+            <div class="d-flex justify-content-center gap-3 mb-3">
+                <a href="#" class="text-white-50"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-dribbble"></i></a>
+            </div>
+            <p class="mb-0 text-white-50">Copyright 2024 Angora. Crafted for practice.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const toggle = document.querySelector('.theme-toggle');
+        const panel = document.querySelector('.theme-panel');
+        const dots = document.querySelectorAll('.color-dot');
+        toggle.addEventListener('click', () => panel.classList.toggle('open'));
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const color = dot.dataset.color;
+                document.documentElement.style.setProperty('--accent', color);
+            });
+        });
+        document.addEventListener('click', (e) => {
+            if (!panel.contains(e.target) && !toggle.contains(e.target)) {
+                panel.classList.remove('open');
+            }
+        });
+    </script>
+</body>
+</html>
+
